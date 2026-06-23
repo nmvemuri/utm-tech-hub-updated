@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Universal Tech Movement — Free Tech Help for Austin</title>
+<meta name="description" content="Universal Tech Movement (UTM) — free WiFi, hardware, software and tech-career support for communities in need across Austin, TX. A tech ecosystem for all." />
+<link rel="icon" href="assets/favicon.png" />
+<link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+<!-- ===================== HEADER / NAV ===================== -->
+<header class="site-header">
+  <nav class="nav">
+    <a href="index.html" class="nav-logo" aria-label="Universal Tech Movement — home">
+      <img src="assets/utm-logo-white.png" alt="Universal Tech Movement" />
+    </a>
+    <button class="nav-toggle" aria-label="Menu">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+    </button>
+    <div class="nav-links">
+      <a href="my-utm.html" class="nav-link">My UTM</a>
+      <a href="resource-library.html" class="nav-link">Resource Library</a>
+      <a href="ask-ai.html" class="nav-link">Ask AI</a>
+    </div>
+    <div class="nav-spacer"></div>
+    <div class="nav-actions">
+      <a href="#contact" class="btn btn-ghost-light">Contact Us</a>
+      <a href="#donate" class="btn btn-cta">Donate</a>
+    </div>
+  </nav>
+</header>
+
+<!-- ===================== HERO ===================== -->
+<section class="hero">
+  <div class="wrap hero-inner">
+    <div class="hero-copy">
+      <span class="eyebrow" style="color:var(--utm-accent)">Universal Tech Movement · Austin, TX</span>
+      <h1>Free Tech Help for our <span class="hl">Austin Community</span></h1>
+      <p class="lead">From spotty WiFi to a broken laptop to your first job in tech — UTM connects communities in need to the tools, skills and people that move them forward.</p>
+      <div class="hero-badges">
+        <span class="hero-badge">✓ 100% free support</span>
+        <span class="hero-badge">✓ In-person &amp; online</span>
+        <span class="hero-badge">✓ A tech ecosystem for all</span>
+      </div>
+      <div class="hero-cta">
+        <a href="ask-ai.html" class="btn btn-cta">Need Help?</a>
+        <a href="resource-library.html" class="btn btn-white">Visit our Resource Library</a>
+      </div>
+    </div>
+
+    <!-- Auto-playing AI demo reel (obfusca.ai-style) — watch it work, no live input -->
+    <div class="chat-demo" id="heroDemo" aria-label="UTM Assistant demo" aria-hidden="true">
+      <div class="chat-demo-head">
+        <div class="avatar"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#063b60" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 6 15 12 9 18"/></svg></div>
+        <div>
+          <div class="who">UTM Assistant</div>
+          <div class="status"><span class="dot"></span> Live demo · watch it work</div>
+        </div>
+        <span class="demo-tag">DEMO</span>
+      </div>
+      <div class="chat-body" id="heroBody"></div>
+      <!-- Non-interactive faux input: the demo "types" into it automatically -->
+      <div class="chat-input faux" aria-hidden="true">
+        <div class="faux-field"><span class="typed" id="heroTyped"></span><span class="caret"></span></div>
+        <span class="chat-send" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+        </span>
+      </div>
+      <a class="demo-cta" href="ask-ai.html">Want to ask your own question? Open the assistant →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== WHAT DO YOU NEED HELP WITH ===================== -->
+<section class="section alt" id="help">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Support areas</span>
+      <h2>What do you need help with?</h2>
+      <p>Pick an area below and we'll connect you with free guides, in-person clinics and our volunteer team.</p>
+    </div>
+
+    <div class="help-grid">
+      <!-- WiFi -->
+      <a href="resource-library.html#wifi" class="help-card has-photo" style="background-image:url('assets/help-wifi.jpg')">
+        <div class="help-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.55a11 11 0 0 1 14.08 0"/><path d="M1.42 9a16 16 0 0 1 21.16 0"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><line x1="12" y1="20" x2="12.01" y2="20"/></svg>
+        </div>
+        <h3>WiFi &amp; Internet</h3>
+        <p>Get connected, fix dropouts, and find affordable home internet programs in Austin.</p>
+        <span class="go">Get WiFi help <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+      </a>
+      <!-- Hardware -->
+      <a href="resource-library.html#hardware" class="help-card has-photo" style="background-image:url('assets/help-hardware.jpg')">
+        <div class="help-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+        </div>
+        <h3>Hardware</h3>
+        <p>Laptops, phones and devices that won't start or need repair — plus low-cost refurbished gear.</p>
+        <span class="go">Fix my device <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+      </a>
+      <!-- Software -->
+      <a href="resource-library.html#software" class="help-card has-photo" style="background-image:url('assets/help-software.jpg')">
+        <div class="help-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+        </div>
+        <h3>Software</h3>
+        <p>Apps, updates, email, accounts and staying safe online — explained step by step.</p>
+        <span class="go">Software help <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+      </a>
+      <!-- Jobs -->
+      <a href="resource-library.html#jobs" class="help-card has-photo" style="background-image:url('assets/help-jobs.jpg')">
+        <div class="help-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+        </div>
+        <h3>Jobs &amp; Careers</h3>
+        <p>Universal Tech Pathways training, resume reviews, interviews and job placement.</p>
+        <span class="go">Build a career <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+      </a>
+    </div>
+
+    <!-- Extra full-width button to the full Resource Library -->
+    <div class="help-cta-row">
+      <a href="resource-library.html" class="help-card feature" style="max-width:760px;margin:0 auto;flex-direction:row;align-items:center;text-align:left">
+        <div class="help-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+        </div>
+        <div style="flex:1">
+          <h3>Browse the full Resource Library</h3>
+          <p>Every guide, clinic and program in one place — WiFi, hardware, software, jobs, digital literacy &amp; online safety.</p>
+        </div>
+        <span class="go">Open library <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== VOLUNTEER EVENTS ===================== -->
+<section class="section" id="events">
+  <video class="events-bg" autoplay muted loop playsinline preload="auto" poster="assets/volunteer-poster.jpg">
+    <source src="assets/volunteer.mp4" type="video/mp4" />
+  </video>
+  <div class="events-overlay"></div>
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Join the Movement</span>
+      <h2>Upcoming volunteer events</h2>
+      <p>Lend your skills — or come learn. Every event helps connect communities in need to the tech industry.</p>
+    </div>
+
+    <div class="events">
+      <article class="event-card">
+        <div class="event-top">
+          <div class="event-date"><span class="d">12</span><span class="m">Jul</span></div>
+          <span class="event-tag" style="background:rgba(255,255,255,.18);color:#fff">Repair Clinic</span>
+          <h3>Device Repair &amp; Refurb Day</h3>
+        </div>
+        <div class="event-body">
+          <div class="event-meta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> UTM Hub · 6633 E Hwy 290, Austin</div>
+          <div class="event-meta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 14"/></svg> 10:00 AM – 2:00 PM</div>
+          <p>Help refurbish donated laptops and fix neighbors' devices. No experience needed — we'll train you on site.</p>
+          <a href="#contact" class="btn btn-outline" style="align-self:flex-start">Sign up to volunteer</a>
+        </div>
+      </article>
+
+      <article class="event-card">
+        <div class="event-top t2">
+          <div class="event-date"><span class="d">19</span><span class="m">Jul</span></div>
+          <span class="event-tag" style="background:rgba(255,255,255,.18);color:#fff">Workshop</span>
+          <h3>Digital Literacy Workshop</h3>
+        </div>
+        <div class="event-body">
+          <div class="event-meta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> Austin Public Library · Central</div>
+          <div class="event-meta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 14"/></svg> 1:00 PM – 3:30 PM</div>
+          <p>Volunteer mentors teach email, video calls, online safety and job-search basics to community members.</p>
+          <a href="#contact" class="btn btn-outline" style="align-self:flex-start">Become a mentor</a>
+        </div>
+      </article>
+
+      <article class="event-card">
+        <div class="event-top t3">
+          <div class="event-date"><span class="d">02</span><span class="m">Aug</span></div>
+          <span class="event-tag" style="background:rgba(255,255,255,.18);color:#fff">Careers</span>
+          <h3>Tech Pathways Career Fair</h3>
+        </div>
+        <div class="event-body">
+          <div class="event-meta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> UTM Hub · Austin, TX</div>
+          <div class="event-meta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 14"/></svg> 9:00 AM – 1:00 PM</div>
+          <p>Connect learners with hiring partners. Volunteer to run resume reviews and mock interviews.</p>
+          <a href="#contact" class="btn btn-outline" style="align-self:flex-start">Volunteer at the fair</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== DONATE ===================== -->
+<section class="section donate" id="donate">
+  <div class="wrap donate-inner">
+    <div class="donate-copy">
+      <span class="eyebrow" style="color:var(--utm-accent)">Support the Movement</span>
+      <h2>Your gift radically changes lives</h2>
+      <p>Universal Tech Movement is a 501(c)(3) nonprofit. Every dollar funds free repairs, internet access, devices and tech training for communities in need across Austin.</p>
+      <div class="donate-stats">
+        <div class="stat"><div class="n">$50</div><div class="l">Refurbished device for a neighbor</div></div>
+        <div class="stat"><div class="n">$120</div><div class="l">A month of home internet</div></div>
+        <div class="stat"><div class="n">$500</div><div class="l">Sponsors a Tech Pathways learner</div></div>
+      </div>
+    </div>
+
+    <form class="donate-card" data-demo="🎉 Thank you! This is a demo — connect a payment processor to go live." data-note>
+      <h3>Make a donation</h3>
+      <p class="sub">Join the Movement — give a one-time gift</p>
+      <div class="amount-grid">
+        <button type="button" class="amount">$25</button>
+        <button type="button" class="amount active">$50</button>
+        <button type="button" class="amount">$100</button>
+        <button type="button" class="amount">$250</button>
+        <button type="button" class="amount">$500</button>
+        <button type="button" class="amount">$1k</button>
+      </div>
+      <input class="amount-custom" type="number" min="1" placeholder="Other amount ($)" />
+      <button type="submit" class="btn btn-cta">Donate now</button>
+      <p class="donate-note">UTM is a 501(c)(3) — donations are tax-deductible.</p>
+    </form>
+  </div>
+</section>
+
+<!-- ===================== CONTACT (footer) ===================== -->
+<footer class="contact" id="contact">
+  <div class="wrap contact-inner">
+    <div>
+      <span class="eyebrow" style="color:var(--utm-accent)">Get in touch</span>
+      <h2>Contact Universal Tech Movement</h2>
+      <p>Questions, support requests, partnerships or press — reach our Austin team directly. We're here to help you join the Movement.</p>
+      <ul class="contact-list">
+        <li>
+          <span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+          <div><div class="lbl">Visit us</div>6633 E Hwy 290 #212, Austin, TX</div>
+        </li>
+        <li>
+          <span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
+          <div><div class="lbl">Call</div><a href="tel:+15123000481">(512) 300-0481</a></div>
+        </li>
+        <li>
+          <span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><polyline points="22,6 12,13 2,6"/></svg></span>
+          <div><div class="lbl">Email</div><a href="mailto:contact@joinutm.org">contact@joinutm.org</a></div>
+        </li>
+        <li>
+          <span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></span>
+          <div><div class="lbl">Online</div><a href="https://www.joinutm.org" target="_blank" rel="noopener">www.joinutm.org</a> · @joinUTM</div>
+        </li>
+      </ul>
+    </div>
+
+    <form class="contact-form" data-demo="✅ Thanks! This is a demo form — your message would reach the UTM team.">
+      <h3>Send us a message</h3>
+      <div class="field"><label>Name</label><input type="text" required placeholder="Your name" /></div>
+      <div class="field"><label>Email</label><input type="email" required placeholder="you@email.com" /></div>
+      <div class="field"><label>How can we help?</label><textarea required placeholder="Tell us what you need help with…"></textarea></div>
+      <button type="submit" class="btn btn-cta">Send message</button>
+    </form>
+  </div>
+
+  <div class="wrap">
+    <div class="footer-bar">
+      <img src="assets/utm-logo-white.png" alt="Universal Tech Movement" />
+      <span>© 2026 Universal Tech Movement · A 501(c)(3) nonprofit ed-tech · A tech ecosystem for all.</span>
+      <div class="social">
+        <a href="https://www.joinutm.org" target="_blank" rel="noopener" aria-label="Website"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></a>
+        <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><line x1="17.5" y1="6.5" x2="17.5" y2="6.5"/></svg></a>
+        <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="js/chat.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

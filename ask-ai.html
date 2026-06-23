@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Ask AI — Universal Tech Movement Assistant</title>
+<meta name="description" content="Chat with the UTM Assistant — free, instant tech help for WiFi, hardware, software and careers." />
+<link rel="icon" href="assets/favicon.png" />
+<link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="ai-page">
+
+<!-- ===================== ANIMATED BRAND BACKGROUND ===================== -->
+<div class="ai-aurora" aria-hidden="true">
+  <span class="orb orb-1"></span>
+  <span class="orb orb-2"></span>
+  <span class="orb orb-3"></span>
+  <span class="orb orb-4"></span>
+  <span class="circuit"></span>
+  <span class="grid"></span>
+</div>
+
+<!-- ===================== HEADER / NAV ===================== -->
+<header class="site-header">
+  <nav class="nav">
+    <a href="index.html" class="nav-logo" aria-label="Universal Tech Movement — home">
+      <img src="assets/utm-logo-white.png" alt="Universal Tech Movement" />
+    </a>
+    <button class="nav-toggle" aria-label="Menu">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+    </button>
+    <div class="nav-links">
+      <a href="my-utm.html" class="nav-link">My UTM</a>
+      <a href="resource-library.html" class="nav-link">Resource Library</a>
+      <a href="ask-ai.html" class="nav-link active">Ask AI</a>
+    </div>
+    <div class="nav-spacer"></div>
+    <div class="nav-actions">
+      <a href="index.html#contact" class="btn btn-ghost-light">Contact Us</a>
+      <a href="index.html#donate" class="btn btn-cta">Donate</a>
+    </div>
+  </nav>
+</header>
+
+<!-- ===================== FULL-PAGE CHAT ===================== -->
+<main class="ai-shell">
+  <div class="ai-stream" id="aiStream">
+    <!-- Greeting + suggested prompts (cleared on first message) -->
+    <div class="ai-greeting" id="aiGreeting">
+      <h1>Hi, I'm the UTM Assistant</h1>
+      <p>Free, instant tech help for our Austin community. Ask me anything about WiFi, hardware, software or starting a career in tech.</p>
+      <div class="ai-prompts">
+        <button class="ai-prompt" data-q="My WiFi keeps dropping — how do I fix it?">
+          <span class="pi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.55a11 11 0 0 1 14.08 0"/><path d="M1.42 9a16 16 0 0 1 21.16 0"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><line x1="12" y1="20" x2="12.01" y2="20"/></svg></span>
+          <span>My WiFi keeps dropping — how do I fix it?</span>
+        </button>
+        <button class="ai-prompt" data-q="My laptop won't turn on. What should I check?">
+          <span class="pi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></span>
+          <span>My laptop won't turn on. What should I check?</span>
+        </button>
+        <button class="ai-prompt" data-q="How do I start a career in tech with UTM?">
+          <span class="pi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg></span>
+          <span>How do I start a career in tech with UTM?</span>
+        </button>
+        <button class="ai-prompt" data-q="I think I got a phishing email — what do I do?">
+          <span class="pi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></span>
+          <span>I think I got a phishing email — what do I do?</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Composer -->
+  <div class="ai-composer">
+    <form class="ai-composer-inner" id="aiForm">
+      <textarea id="aiInput" rows="1" placeholder="Ask the UTM Assistant…" aria-label="Message"></textarea>
+      <button class="chat-send" type="submit" aria-label="Send">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+      </button>
+    </form>
+    <p class="ai-disclaimer">UTM Assistant is a demo. For urgent help, call (512) 300-0481 or visit our Austin hub.</p>
+  </div>
+</main>
+
+<script src="js/chat.js"></script>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  // mobile nav
+  const nav = document.querySelector(".nav");
+  document.querySelector(".nav-toggle")?.addEventListener("click", () => nav.classList.toggle("open"));
+
+  const stream = document.getElementById("aiStream");
+  const greeting = document.getElementById("aiGreeting");
+  const form = document.getElementById("aiForm");
+  const input = document.getElementById("aiInput");
+
+  const scroll = () => (stream.scrollTop = stream.scrollHeight);
+
+  function addTurn(role, html) {
+    const turn = document.createElement("div");
+    turn.className = "ai-turn " + role;
+    const isBot = role === "bot";
+    turn.innerHTML =
+      '<div class="ava">' + (isBot ? '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#063b60" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 6 15 12 9 18"/></svg>' : "You") + "</div>" +
+      '<div class="bubble"><div class="role">' + (isBot ? "UTM Assistant" : "You") + "</div>" + html + "</div>";
+    stream.appendChild(turn);
+    scroll();
+    return turn;
+  }
+
+  function ask(text) {
+    if (!text.trim()) return;
+    if (greeting) greeting.remove();
+    addTurn("user", window.UTMChat.render(text));
+    const typing = addTurn("bot", '<div class="msg typing" style="display:inline-flex;padding:8px 14px"><span></span><span></span><span></span></div>');
+    setTimeout(() => {
+      typing.remove();
+      addTurn("bot", window.UTMChat.render(window.UTMChat.getReply(text)));
+    }, 700 + Math.random() * 600);
+  }
+
+  // suggested prompt cards
+  document.querySelectorAll(".ai-prompt").forEach((b) =>
+    b.addEventListener("click", () => ask(b.dataset.q))
+  );
+
+  // auto-grow textarea
+  input.addEventListener("input", () => {
+    input.style.height = "auto";
+    input.style.height = Math.min(input.scrollHeight, 160) + "px";
+  });
+  // Enter to send, Shift+Enter for newline
+  input.addEventListener("keydown", (e) => {
+    if (e.key === "Enter" && !e.shiftKey) {
+      e.preventDefault();
+      form.requestSubmit();
+    }
+  });
+  form.addEventListener("submit", (e) => {
+    e.preventDefault();
+    ask(input.value);
+    input.value = "";
+    input.style.height = "auto";
+  });
+});
+</script>
+</body>
+</html>
